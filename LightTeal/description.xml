@@ -14,6 +14,6 @@
         <name>Light Teal</name>
     </display-name>
     <icon>
-        <default xlink:href="logo.png"/>
+        <default xlink:href="assets/theme-writer.png"/>
     </icon>
 </description>
