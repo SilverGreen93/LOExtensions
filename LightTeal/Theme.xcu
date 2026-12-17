@@ -503,7 +503,7 @@
       </node>
     </node>
     <prop oor:name="CurrentColorScheme">
-      <value>Dark Gray</value>
+      <value>Light Teal</value>
     </prop>
   </node>
 </oor:component-data>
