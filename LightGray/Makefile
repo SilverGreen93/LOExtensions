@@ -1,2 +1,2 @@
 run :
-	zip -r LightGray.oxt "."
+	zip -r LightGray.oxt "." -x "*.oxt"
